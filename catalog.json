@@ -1,0 +1,65 @@
+{
+  "updated": "2026-07-21",
+  "note": "การ์ด BaeLabs — public catalog. ฟิลด์ author แสดงสีส้มบนการ์ด (เครดิตเจ้าของ). ตัดความเห็นเชิงกลยุทธ์ภายในออกแล้ว.",
+  "statuses": {
+    "bookmark": "🔖 จับตา — สนใจ ประเมินแล้ว ยังไม่ใช้จริง",
+    "use": "🟢 ใช้จริงแล้ว",
+    "create": "🔨 สร้างเอง"
+  },
+  "entries": [
+    {
+      "name": "assistant-agent-ladder",
+      "status": "create",
+      "kind": "own",
+      "author": "BaepatLabs",
+      "license": "-",
+      "url": "https://github.com/BaepatLabs/assistant-agent-ladder",
+      "blurb": "จัดอันดับโมเดลตาม tier (ถูก→ฉลาด) ใช้ตัวอ่อนสุดที่ยังทำงานได้ · dispatcher route แต่ละงานไปชั้นที่เหมาะ · parallel workers ตามสเปคเครื่อง (แนวตั้ง=คุณภาพ, แนวนอน=จำนวนที่รันพร้อมกัน)"
+    },
+    {
+      "name": "fable-method",
+      "status": "bookmark",
+      "kind": "external",
+      "author": "Sahir619",
+      "license": "MIT",
+      "url": "https://github.com/Sahir619/fable-method",
+      "blurb": "ชุดสกิลวินัยการทำงานของ agent — classify → define done → evidence → decide → act → verify → report + adversarial judge ที่ไม่เชื่ออะไรที่ไม่เห็นกับตา"
+    },
+    {
+      "name": "karpathy-guidelines",
+      "status": "bookmark",
+      "kind": "external",
+      "author": "multica-ai (อิงจาก Andrej Karpathy)",
+      "license": "MIT",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "blurb": "แนวทางลดความผิดพลาดตอน LLM เขียนโค้ด: คิดก่อนโค้ด, simplicity, surgical change, ตั้ง success criteria ที่ตรวจได้"
+    },
+    {
+      "name": "debug-mantra",
+      "status": "bookmark",
+      "kind": "external",
+      "author": "thananon (9arm-skills)",
+      "license": "ไม่ระบุ",
+      "url": "https://github.com/thananon/9arm-skills/tree/main/skills/engineering/debug-mantra",
+      "blurb": "วินัยดีบั๊ก 4 ข้อ: reproduce → รู้ fail path → พยายาม falsify สมมติฐาน → เก็บ breadcrumb ledger"
+    },
+    {
+      "name": "scrutinize",
+      "status": "bookmark",
+      "kind": "external",
+      "author": "thananon (9arm-skills)",
+      "license": "ไม่ระบุ",
+      "url": "https://github.com/thananon/9arm-skills/tree/main/skills/engineering/scrutinize",
+      "blurb": "รีวิวแบบคนนอก: ตั้งคำถามว่าควรมี/ง่ายกว่ามั้ย แล้ว trace code path จริงยืนยันว่าทำตามที่อ้าง"
+    },
+    {
+      "name": "NameThatUI",
+      "status": "bookmark",
+      "kind": "external",
+      "author": "namethatui.com",
+      "license": "-",
+      "url": "https://namethatui.com",
+      "blurb": "พจนานุกรมภาพของ UI — อธิบาย element แบบมั่ว ๆ ได้ชื่อจริง + สัญลักษณ์ API + prompt พร้อมวางให้ coding agent"
+    }
+  ]
+}
