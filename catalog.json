@@ -1,5 +1,5 @@
 {
- "updated": "2026-07-23",
+ "updated": "2026-08-02",
  "note": "การ์ด BaeLabs — public catalog. ฟิลด์ author แสดงสีส้มบนการ์ด (เครดิตเจ้าของ). ตัดความเห็นเชิงกลยุทธ์ภายในออกแล้ว.",
  "statuses": {
   "bookmark": "🔖 จับตา — สนใจ ประเมินแล้ว ยังไม่ใช้จริง",
@@ -24,6 +24,15 @@
    "license": "MIT",
    "url": "https://github.com/BaepatLabs/background-remover",
    "blurb": "ลบพื้นหลังออฟไลน์ด้วย engine เราเอง (ISNet+U2Net ensemble) ไม่ใช้ rembg · --clean เก็บขอบเนียน + --decontaminate ล้าง halo · ออกเป็น PNG โปร่งใสหรือวางบนพื้นสี"
+  },
+  {
+   "name": "project-taskmap",
+   "status": "create",
+   "kind": "own",
+   "author": "BaepatLabs",
+   "license": "MIT",
+   "url": "https://github.com/BaepatLabs/project-taskmap",
+   "blurb": "สกิลคุมโปรเจกต์ใหญ่ — แตกแผนเป็น task map ที่รู้ลำดับพึ่งพากัน (dependency) หยิบทำเฉพาะข้อที่พร้อมจริง · ขนานได้เฉพาะ write scope ที่ไม่ทับกัน · ติ๊กเสร็จได้ต่อเมื่อมีหลักฐาน · แนวคิด adapt จาก Task Master (MIT)"
   },
   {
    "name": "karpathy-guidelines",
